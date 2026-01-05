@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kummara Sai Pranitha | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font (Closest to ITC Benguiat) -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Sparkle Canvas -->
+<canvas id="sparkleCanvas"></canvas>
+<canvas id="stars"></canvas>
+
+
+<!-- LOADER -->
+<div id="loader">
+    <h1 class="loader-text">KUMMARA SAI PRANITHA</h1>
+</div>
+
+
+<!-- INTRO -->
+<section id="intro">
+    <div class="scanline"></div>
+    <h1 id="intro-name">
+        <span>KUMMARA</span>
+        <span>SAI</span>
+        <span>PRANITHA</span>
+    </h1>
+    <p id="intro-sub"></p>
+</section>
+
+
+<!-- NAVBAR -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#certifications">Achievements</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="section">
+    <h2 class="section-title">WELCOME</h2>
+    <p class="tagline">
+    Aspiring Data Engineer building intelligent, scalable systems with AI-driven insights
+</p>
+<div style="height: 350px;"></div>
+
+
+
+<!-- ABOUT -->
+<section id="about" class="section card">
+    <h2 class="section-title">ABOUT ME</h2>
+    <p>
+I am a motivated Computer Science undergraduate with a strong interest in
+<span>Data Engineering</span> and <span>Artificial Intelligence</span>.
+I enjoy working on meaningful projects that combine technology with creativity
+and real-world impact.
+
+I value teamwork, communication, and continuous learning, and I actively seek
+opportunities to build scalable systems, analyze data, and develop intelligent
+solutions. As a fresher, I bring curiosity, adaptability, and a strong academic
+foundation to every project I work on.
+</p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+    <h2 class="section-title">SKILLS</h2>
+    <div class="skills-grid">
+    <!-- Programming -->
+    <div class="skill">C</div>
+    <div class="skill">Java</div>
+    <div class="skill">Python</div>
+
+    <!-- Web -->
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">React JS</div>
+
+    <!-- Data & AI -->
+    <div class="skill">Data Engineering</div>
+    <div class="skill">Machine Learning</div>
+    <div class="skill">Deep Learning</div>
+    <div class="skill">Computer Vision</div>
+    <div class="skill">LLMs</div>
+
+    <!-- Tools -->
+    <div class="skill">Git</div>
+    <div class="skill">MongoDB</div>
+    <div class="skill">MySQL</div>
+    <div class="skill">Linux</div>
+    <div class="skill">Power BI</div>
+    <div class="skill">REST APIs</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+    <h2 class="section-title">PROJECTS</h2>
+   <div class="projects-grid">
+
+    <div class="project-card">
+        <h3>EQUIP GRIP PRO (Patent Published)</h3>
+        <p>
+            Developed smart gloves for extreme climatic conditions using
+            temperature-sensitive silicon heating pads and IoT-based automation.
+            Designed to improve safety for riders and industrial workers.
+        </p>
+        <span>
+            IoT • Embedded Systems • Product Design
+        </span>
+    </div>
+
+    <div class="project-card">
+        <h3>Traffic Anomaly Detection System</h3>
+        <p>
+            Built a data-driven traffic monitoring system using Python,
+            time-series analytics, and machine learning models.
+            Designed pipelines for data ingestion, cleaning,
+            and real-time anomaly detection.
+        </p>
+        <span>
+            Python • Machine Learning • Time-Series • Data Pipelines
+        </span>
+    </div>
+
+    <div class="project-card">
+        <h3>Hive of Creativity</h3>
+        <p>
+            Full-stack art marketplace platform enabling users to buy and sell
+            creative works, generate crafts, and book drawing sessions.
+        </p>
+        <span>
+            HTML • CSS • JavaScript • Backend Integration
+        </span>
+    </div>
+
+</div>
+
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="section timeline">
+    <h2 class="section-title">CERTIFICATIONS & ACHIEVEMENTS</h2>
+    <ul>
+    <li>MongoDB Certified Developer – Global Certification</li>
+    <li>Red Hat Certified Enterprise Application Developer</li>
+    <li>Automation Anywhere – Advanced RPA Professional</li>
+    <li>Building LLM Applications with Prompt Engineering – NVIDIA</li>
+    <li>
+        EQUIP GRIP PRO selected for PALS Innowah @ IIT Madras,
+        with patent granted and funding secured
+    </li>
+</ul>
+
+</section>
+
+<!-- RESUME -->
+<section class="section">
+    <button class="resume-btn" onclick="openResume()">View Resume</button>
+</section>
+
+<div id="resumeModal">
+    <div class="resume-box">
+        <h2>Kummara Sai Pranitha</h2>
+        <p>Data Engineer | AI Enthusiast | Fresher</p>
+        <a href="#" class="resume-btn">Download PDF</a>
+        <button onclick="closeResume()">Close</button>
+    </div>
+</div>
+
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <h2 class="section-title">CONTACT</h2>
+    <div class="contact-icons">
+    <!-- EMAIL -->
+    <a href="mailto:saipranitha31012005@gmail.com">
+        Email
+    </a>
+
+    <!-- LINKEDIN -->
+    <a href="https://www.linkedin.com/in/3101saiparnitha" target="_blank" rel="noopener">
+        LinkedIn
+    </a>
+
+    <!-- GITHUB -->
+    <a href="https://github.com/SAIPRANITHA31" target="_blank" rel="noopener">
+        GitHub
+    </a>
+</div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
